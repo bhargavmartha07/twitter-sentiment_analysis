@@ -1,0 +1,8 @@
+.env
+data/unseen/
+model_output/*.bin
+model_output/*.model
+model_output/*.safetensors
+results/
+__pycache__/
+*.pyc

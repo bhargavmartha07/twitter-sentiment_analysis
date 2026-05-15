@@ -1,0 +1,23 @@
+# Core dependencies
+fastapi
+uvicorn
+pydantic
+requests
+python-multipart
+httpx
+
+# ML dependencies
+torch
+transformers
+pandas
+numpy
+datasets
+scikit-learn
+accelerate
+tqdm
+
+# UI dependencies
+streamlit
+
+# Testing
+pytest
